@@ -1,0 +1,18 @@
+venv/
+__pycache__/
+*.pyc
+.env
+*.pt
+*.pth
+
+# Datasets
+*.csv
+*.json
+*.jsonl
+*.parquet
+*.xlsx
+*.zip
+*.tar
+*.gz
+data/
+datasets/
